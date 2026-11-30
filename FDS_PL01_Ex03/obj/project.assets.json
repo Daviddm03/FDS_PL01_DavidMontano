@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\David Montaño\\Documents\\ISTEC\\Primeiro Semestre\\FDS\\Exercicios em aula\\FDS_PL01_Ex03\\FDS_PL01_Ex03.csproj",
+      "projectUniqueName": "C:\\Users\\David Montaño\\Documents\\ISTEC\\Primeiro Semestre\\FDS\\Laboratórios Práticos\\PL01\\FDS_PL01_Ex03\\FDS_PL01_Ex03.csproj",
       "projectName": "FDS_PL01_Ex03",
-      "projectPath": "C:\\Users\\David Montaño\\Documents\\ISTEC\\Primeiro Semestre\\FDS\\Exercicios em aula\\FDS_PL01_Ex03\\FDS_PL01_Ex03.csproj",
+      "projectPath": "C:\\Users\\David Montaño\\Documents\\ISTEC\\Primeiro Semestre\\FDS\\Laboratórios Práticos\\PL01\\FDS_PL01_Ex03\\FDS_PL01_Ex03.csproj",
       "packagesPath": "C:\\Users\\David Montaño\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\David Montaño\\Documents\\ISTEC\\Primeiro Semestre\\FDS\\Exercicios em aula\\FDS_PL01_Ex03\\obj\\",
+      "outputPath": "C:\\Users\\David Montaño\\Documents\\ISTEC\\Primeiro Semestre\\FDS\\Laboratórios Práticos\\PL01\\FDS_PL01_Ex03\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\David Montaño\\AppData\\Roaming\\NuGet\\NuGet.Config"

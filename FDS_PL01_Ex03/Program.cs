@@ -40,4 +40,4 @@ else
     desconto = 0m;
 
 decimal total = subTotal - desconto;
-Console.WriteLine("O valor total é: {0}€ unidade: {1} Desconto: {2}€", total, quantidade, desconto);
+Console.WriteLine("O subtotal é: {0}€ Desconto de: {1}€ Total: {2}€", subTotal, desconto, total);
